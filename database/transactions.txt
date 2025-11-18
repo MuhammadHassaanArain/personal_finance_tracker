@@ -1,0 +1,3 @@
+2025-11-18,Income,Salary,Monthly Salery,3500000
+2025-11-12,Income,Salary,Monthly Salery,3500000
+2025-11-12,Expense,Food,Mess,1500000
